@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>To-Do</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="to-do-list.png" />
+  </head>
+
+  <body>
+    <div class="main-wrapper">
+      <img src="checklist.png" class="doll-image" />
+      <h2>YOUR TO DO</h2>
+      <div class="todo-card">
+        <div class="section-tabs">
+          <span id="officeTab"> Office </span>
+          <span id="personalTab"> Personal </span>
+        </div>
+
+        <div id="emptyState">
+          <img src="mouse-clicker.png" class="click-hand" />
+          <p class="sub-text">Click a tab above to manage your tasks</p>
+        </div>
+
+        <div id="todoContainer" style="display: none">
+          <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search tasks..." />
+          </div>
+
+          <div class="input-section">
+            <input type="text" id="taskInput" placeholder="Add new task..." />
+            <div class="energy-select">
+              <button class="energy-btn active" data-energy="low">☕</button>
+              <button class="energy-btn" data-energy="medium">⚡</button>
+              <button class="energy-btn" data-energy="high">🔥</button>
+            </div>
+            <button id="addBtn">+</button>
+          </div>
+
+          <div class="filterSelect">
+            <span>MOOD:</span>
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="low" style="color: cyan">
+              ☕ Low
+            </button>
+            <button
+              class="filter-btn"
+              data-filter="medium"
+              style="color: #e7ce5c"
+            >
+              ⚡ Medium
+            </button>
+            <button
+              class="filter-btn"
+              data-filter="high"
+              style="color: #c76d2a"
+            >
+              🔥 High
+            </button>
+          </div>
+
+          <ul id="taskList"></ul>
+          <div class="pagination">
+            <button id="prevBtn"><</button>
+            <span id="pageNumber">1</span>
+            <button id="nextBtn">></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
